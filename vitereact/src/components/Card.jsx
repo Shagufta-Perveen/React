@@ -8,15 +8,15 @@ function Card({ id, index, rating, title, desc }) {
           ref={provided.innerRef}
           {...provided.draggableProps}
           {...provided.dragHandleProps}
-          className="relative max-w-lg p-8 border border-gray-100 bg-white shadow-xl rounded-xl mb-4"
+          className="relative max-w-lg p-8 border border-gray-100 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-xl rounded-xl mb-4"
         >
-          <span className="absolute right-4 top-4 rounded-full px-3 py-1.5 bg-green-100 text-green-600 font-medium text-xs">
+          <span className="absolute right-4 top-4 rounded-full px-3 py-1.5 bg-green-100 dark:bg-green-900 text-green-600 dark:text-green-200 font-medium text-xs">
             {rating}
           </span>
 
-          <div className="mt-4 text-black sm:pr-8">
+          <div className="mt-4 text-slate-900 dark:text-slate-100 sm:pr-8">
             <svg
-              className="w-8 h-8 sm:w-10 sm:h-10"
+              className="w-8 h-8 sm:w-10 sm:h-10 text-slate-800 dark:text-slate-200"
               fill="none"
               stroke="currentColor"
               viewBox="0 0 24 24"
@@ -30,9 +30,9 @@ function Card({ id, index, rating, title, desc }) {
               ></path>
             </svg>
 
-            <h5 className="mt-4 text-xl font-bold text-black-300">{title}</h5>
+            <h5 className="mt-4 text-xl font-bold text-slate-900 dark:text-slate-100">{title}</h5>
 
-            <p className="mt-2 text-sm text-black-300">{desc}</p>
+            <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{desc}</p>
           </div>
         </div>
       )}
